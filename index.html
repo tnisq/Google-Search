@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="A futuristic 3D Google-inspired search experience with animations, interactive search, image search and floating glassmorphism UI.">
+
+    <meta name="keywords"
+        content="Google search, 3D website, floating website, animated search, futuristic website">
+
+    <meta name="author" content="3D Search Experience">
+
+    <title>Google — 3D Floating Search</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="cursor-glow"></div>
+
+    <div class="progress"></div>
+
+    <nav class="nav glass">
+
+        <a class="brand"
+            href="#home"
+            aria-label="Google Home">
+
+            <span class="g-blue">G</span>
+            <span class="g-red">o</span>
+            <span class="g-yellow">o</span>
+            <span class="g-blue">g</span>
+            <span class="g-green">l</span>
+            <span class="g-red">e</span>
+
+        </a>
+
+        <div class="nav-links">
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#about">
+                About
+            </a>
+
+            <a href="#images">
+                Images
+            </a>
+
+        </div>
+
+        <button
+            class="nav-search"
+            id="navSearch"
+            aria-label="Focus search">
+
+            ⌕
+
+        </button>
+
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="home" class="hero section">
+
+            <div class="orb orb-1"></div>
+
+            <div class="orb orb-2"></div>
+
+            <div class="grid-floor"></div>
+
+            <div class="hero-content">
+
+                <div
+                    class="floating-logo"
+                    aria-label="Google">
+
+                    <span class="g-blue">G</span>
+                    <span class="g-red">o</span>
+                    <span class="g-yellow">o</span>
+                    <span class="g-blue">g</span>
+                    <span class="g-green">l</span>
+                    <span class="g-red">e</span>
+
+                </div>
+
+                <p class="eyebrow">
+                    SEARCH • EXPLORE • DISCOVER
+                </p>
+
+                <h1>
+
+                    A new dimension
+                    <br>
+
+                    <span>
+                        for search.
+                    </span>
+
+                </h1>
+
+                <p class="sub">
+
+                    A cinematic, floating Google-inspired
+                    search experience with depth, motion
+                    and responsive interactions.
+
+                </p>
+
+                <form
+                    class="search-box glass"
+                    id="searchForm">
+
+                    <span class="search-icon">
+                        ⌕
+                    </span>
+
+                    <input
+                        id="searchInput"
+                        type="text"
+                        placeholder="Search the web..."
+                        autocomplete="off">
+
+                    <button
+                        type="button"
+                        class="clear"
+                        id="clearBtn"
+                        aria-label="Clear search">
+
+                        ×
+
+                    </button>
+
+                    <button
+                        class="search-btn"
+                        type="submit">
+
+                        Search
+
+                    </button>
+
+                </form>
+
+                <div class="quick-actions">
+
+                    <button
+                        class="pill"
+                        id="luckyBtn">
+
+                        I'm Feeling Lucky
+
+                    </button>
+
+                    <button
+                        class="pill"
+                        id="focusBtn">
+
+                        Focus Search
+
+                    </button>
+
+                </div>
+
+                <div
+                    id="searchStatus"
+                    class="status">
+                </div>
+
+            </div>
+
+            <div
+                class="floating-card card-a glass parallax"
+                data-speed="0.12">
+
+                <span>
+                    01
+                </span>
+
+                <b>
+                    Fast
+                </b>
+
+                <small>
+                    Instant results
+                </small>
+
+            </div>
+
+            <div
+                class="floating-card card-b glass parallax"
+                data-speed="-0.08">
+
+                <span>
+                    02
+                </span>
+
+                <b>
+                    Simple
+                </b>
+
+                <small>
+                    Clean discovery
+                </small>
+
+            </div>
+
+            <div
+                class="floating-card card-c glass parallax"
+                data-speed="0.16">
+
+                <span>
+                    03
+                </span>
+
+                <b>
+                    Everywhere
+                </b>
+
+                <small>
+                    One search away
+                </small>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section
+            id="about"
+            class="section about">
+
+            <div class="section-heading reveal">
+
+                <p class="eyebrow">
+                    ABOUT THE EXPERIENCE
+                </p>
+
+                <h2>
+
+                    Search, but
+                    <span>
+                        floating.
+                    </span>
+
+                </h2>
+
+                <p>
+
+                    Scroll to move through layers of
+                    content. Hover over cards to tilt
+                    them in 3D. The interface is built
+                    with plain HTML, CSS and JavaScript.
+
+                </p>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <article
+                    class="feature-card glass tilt reveal">
+
+                    <div class="feature-number">
+                        01
+                    </div>
+
+                    <h3>
+                        Depth
+                    </h3>
+
+                    <p>
+
+                        Perspective transforms and
+                        floating layers create a soft
+                        3D space that reacts to your
+                        pointer.
+
+                    </p>
+
+                    <div class="mini-orb"></div>
+
+                </article>
+
+                <article
+                    class="feature-card glass tilt reveal">
+
+                    <div class="feature-number">
+                        02
+                    </div>
+
+                    <h3>
+                        Motion
+                    </h3>
+
+                    <p>
+
+                        Scroll reveals, magnetic buttons,
+                        animated backgrounds and
+                        micro-interactions keep the
+                        page alive.
+
+                    </p>
+
+                    <div class="mini-orb"></div>
+
+                </article>
+
+                <article
+                    class="feature-card glass tilt reveal">
+
+                    <div class="feature-number">
+                        03
+                    </div>
+
+                    <h3>
+                        Working Search
+                    </h3>
+
+                    <p>
+
+                        Enter a query and the page opens
+                        a real Google search in a new tab.
+                        Try the image search below too.
+
+                    </p>
+
+                    <div class="mini-orb"></div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMAGE SEARCH -->
+
+        <section
+            id="images"
+            class="section images">
+
+            <div class="section-heading reveal">
+
+                <p class="eyebrow">
+                    IMAGE DISCOVERY
+                </p>
+
+                <h2>
+
+                    See what you're
+                    <span>
+                        searching.
+                    </span>
+
+                </h2>
+
+                <p>
+
+                    Search Google Images directly
+                    from this interface.
+
+                </p>
+
+            </div>
+
+            <div
+                class="image-search glass reveal">
+
+                <span>
+                    ⌕
+                </span>
+
+                <input
+                    id="imageInput"
+                    type="text"
+                    placeholder="Search images...">
+
+                <button
+                    id="imageSearchBtn">
+
+                    Search Images
+
+                </button>
+
+            </div>
+
+            <div class="gallery">
+
+                <button
+                    class="gallery-card reveal"
+                    data-query="space galaxy">
+
+                    <div class="fake-image space">
+                    </div>
+
+                    <strong>
+                        Space
+                    </strong>
+
+                    <small>
+                        Explore galaxies
+                    </small>
+
+                </button>
+
+                <button
+                    class="gallery-card reveal"
+                    data-query="mountain landscape">
+
+                    <div class="fake-image mountain">
+                    </div>
+
+                    <strong>
+                        Mountains
+                    </strong>
+
+                    <small>
+                        Find landscapes
+                    </small>
+
+                </button>
+
+                <button
+                    class="gallery-card reveal"
+                    data-query="future technology">
+
+                    <div class="fake-image tech">
+                    </div>
+
+                    <strong>
+                        Technology
+                    </strong>
+
+                    <small>
+                        Discover the future
+                    </small>
+
+                </button>
+
+                <button
+                    class="gallery-card reveal"
+                    data-query="ocean underwater">
+
+                    <div class="fake-image ocean">
+                    </div>
+
+                    <strong>
+                        Ocean
+                    </strong>
+
+                    <small>
+                        Dive deeper
+                    </small>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+
+        <section class="cta section reveal">
+
+            <div class="cta-glow"></div>
+
+            <p class="eyebrow">
+                READY?
+            </p>
+
+            <h2>
+
+                Type something.
+
+                <br>
+
+                <span>
+                    Go anywhere.
+                </span>
+
+            </h2>
+
+            <button
+                class="big-button magnetic"
+                id="backToSearch">
+
+                Start searching →
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <span>
+            Google-inspired 3D concept
+        </span>
+
+        <span>
+            Build by Tanishq
+        </span>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
